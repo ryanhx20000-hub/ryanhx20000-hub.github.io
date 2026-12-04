@@ -8,7 +8,7 @@
 
 ## 工作原理
 
-`index.html` 使用 `meta refresh` + `location.replace()` 跳转到 `./wintem-site/`。这样短链接始终指向最新的作品集，后续更新只需要维护 `wintem-site` 仓库。
+`index.html` 使用 `meta refresh` + `location.replace()` 跳转到 `./wintem-site/?p=portal`。这样短链接直接打开作品领域页，不会停在封面；后续更新只需要维护 `wintem-site` 仓库。
 
 ## 本地预览
 
