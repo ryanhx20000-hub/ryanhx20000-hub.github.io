@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b14">
+  <title>WINTEAM 创意域</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Cpath d='M14 20l8 24 10-16 10 16 8-24' fill='none' stroke='%236ee7ff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <!-- 打开这个短链接后，立即进入完整作品集；不要停留在这个空白入口页。 -->
+  <meta http-equiv="refresh" content="0; url=./wintem-site/">
+  <script>
+    (function () {
+      var target = './wintem-site/';
+      try {
+        var url = new URL(target, window.location.href);
+        window.location.replace(url.href);
+      } catch (e) {
+        window.location.href = target;
+      }
+    })();
+  </script>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 50% 35%, #12213a 0, #070b14 62%);
+      color: #dce8ff;
+      font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+      text-align: center;
+      padding: 24px;
+    }
+    .mark {
+      width: 56px; height: 56px; margin: 0 auto 18px;
+      border: 2px solid rgba(110, 231, 255, .55);
+      border-radius: 16px;
+      position: relative;
+      animation: breathe 1.6s ease-in-out infinite;
+    }
+    .mark::before, .mark::after {
+      content: ""; position: absolute; left: 12px; right: 12px; height: 2px;
+      background: #6ee7ff; border-radius: 2px;
+    }
+    .mark::before { top: 19px; }
+    .mark::after { bottom: 19px; }
+    h1 { font-size: 18px; font-weight: 600; letter-spacing: .08em; margin: 0 0 8px; }
+    p { margin: 0; font-size: 13px; color: #8ea3c4; }
+    a { color: #6ee7ff; }
+    @keyframes breathe { 0%,100% { opacity: .5; transform: scale(.96); } 50% { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { .mark { animation: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true"></div>
+    <h1>正在进入 WINTEAM 创意域</h1>
+    <p>如果没有自动跳转，请点 <a href="./wintem-site/">这里进入作品集</a></p>
+  </main>
+</body>
+</html>
